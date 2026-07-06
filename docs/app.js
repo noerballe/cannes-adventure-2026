@@ -269,7 +269,12 @@ function stopTemplate(item, checked) {
 }
 
 function profileName(profile) {
-  return profile.replace("iphone-", "iPhone ");
+  return {
+    "iphone-1": "Sune",
+    "iphone-2": "Michael",
+    "iphone-3": "Ludvig",
+    "iphone-4": "Storm"
+  }[profile] || "Denne telefon";
 }
 
 function syncProfileSelects() {
