@@ -1,4 +1,4 @@
-const CACHE_NAME = "cannes-adventure-2026-v1";
+const CACHE_NAME = "cannes-adventure-2026-v1.1";
 const ASSETS = [
   "./",
   "./index.html",

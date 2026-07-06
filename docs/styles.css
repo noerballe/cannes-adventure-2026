@@ -109,6 +109,36 @@ h1 {
   line-height: 1.35;
 }
 
+.hero-profile {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: center;
+  width: min(100%, 310px);
+  margin-top: 14px;
+  padding: 9px 10px;
+  border: 1px solid rgba(247, 200, 115, 0.34);
+  border-radius: 8px;
+  background: rgba(7, 20, 29, 0.68);
+  backdrop-filter: blur(14px);
+}
+
+.hero-profile label {
+  color: rgba(247, 239, 226, 0.86);
+  font-size: 0.82rem;
+  font-weight: 900;
+}
+
+.hero-profile select {
+  width: 116px;
+  min-height: 36px;
+  border-color: rgba(247, 200, 115, 0.42);
+  color: var(--gold);
+  font-size: 0.82rem;
+  font-weight: 900;
+  background: rgba(12, 27, 36, 0.96);
+}
+
 .tabbar {
   position: sticky;
   top: 0;
@@ -423,7 +453,7 @@ main {
   font-weight: 800;
 }
 
-select {
+.phone-select {
   width: 100%;
   min-height: 46px;
   border: 1px solid var(--line);

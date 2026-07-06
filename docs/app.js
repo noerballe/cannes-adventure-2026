@@ -179,6 +179,7 @@ function activeDay() {
 
 function render() {
   const done = getDone();
+  syncProfileSelects();
   renderToday(done);
   renderWeek(done);
   renderSpecials();
@@ -271,6 +272,12 @@ function profileName(profile) {
   return profile.replace("iphone-", "iPhone ");
 }
 
+function syncProfileSelects() {
+  document.querySelectorAll(".phone-select").forEach((select) => {
+    select.value = getProfile();
+  });
+}
+
 document.addEventListener("click", (event) => {
   const button = event.target.closest(".check");
   if (!button) return;
@@ -284,10 +291,11 @@ document.addEventListener("click", (event) => {
   render();
 });
 
-document.querySelector("#phoneSelect").value = getProfile();
-document.querySelector("#phoneSelect").addEventListener("change", (event) => {
-  localStorage.setItem(STORE_PROFILE, event.target.value);
-  render();
+document.querySelectorAll(".phone-select").forEach((select) => {
+  select.addEventListener("change", (event) => {
+    localStorage.setItem(STORE_PROFILE, event.target.value);
+    render();
+  });
 });
 
 document.querySelector("#resetDone").addEventListener("click", () => {
