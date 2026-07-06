@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07141d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Cannes 2026">
+  <title>Cannes Adventure 2026</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero" id="top">
+      <img class="hero-art" src="icons/riviera-poster.png" alt="Mørk Riviera med palmer, hav og guldlys">
+      <div class="hero-copy">
+        <p class="eyebrow">Familieferie · 4 iPhones · offline klar</p>
+        <h1>Cannes Adventure 2026</h1>
+        <p class="address">Base: 99 Avenue du Docteur Raymond Picaud</p>
+      </div>
+    </header>
+
+    <nav class="tabbar" aria-label="Hovednavigation">
+      <a href="#today">I dag</a>
+      <a href="#week">Ugeplan</a>
+      <a href="#specials">Radar</a>
+      <a href="#gear">Indkøb</a>
+    </nav>
+
+    <main>
+      <section class="panel today-panel" id="today">
+        <div class="section-heading">
+          <p class="eyebrow">Mandag 6/7</p>
+          <h2>I dag</h2>
+        </div>
+        <div id="todayCard" class="today-card"></div>
+      </section>
+
+      <section class="panel" id="week">
+        <div class="section-heading">
+          <p class="eyebrow">Dag for dag</p>
+          <h2>Ugeplan</h2>
+        </div>
+        <div id="weekPlan" class="week-list"></div>
+      </section>
+
+      <section class="panel" id="specials">
+        <div class="section-heading">
+          <p class="eyebrow">Missioner</p>
+          <h2>Særlige sektioner</h2>
+        </div>
+        <div id="specialSections" class="special-grid"></div>
+      </section>
+
+      <section class="panel" id="gear">
+        <div class="section-heading">
+          <p class="eyebrow">Lokalt gemt</p>
+          <h2>Indstillinger</h2>
+        </div>
+        <div class="settings-row">
+          <label for="phoneSelect">Denne iPhone</label>
+          <select id="phoneSelect" aria-label="Vælg iPhone-profil">
+            <option value="iphone-1">iPhone 1</option>
+            <option value="iphone-2">iPhone 2</option>
+            <option value="iphone-3">iPhone 3</option>
+            <option value="iphone-4">iPhone 4</option>
+          </select>
+        </div>
+        <p class="small-note">Afkrydsninger gemmes kun på den valgte iPhone-profil i denne browser. Ingen backend og ingen sync.</p>
+        <button class="danger-button" id="resetDone" type="button">Nulstil denne iPhone</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
